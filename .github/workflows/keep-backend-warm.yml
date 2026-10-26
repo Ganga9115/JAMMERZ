@@ -16,4 +16,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping backend
-        run: curl -s -o /dev/null -m 30 https://mansakha.onrender.com/ || true
+        run: curl -s -o /dev/null -m 30 https://mansakha-sl7a.onrender.com/ || true
